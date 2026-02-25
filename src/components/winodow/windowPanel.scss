@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html , body{
+    height: 100%;
+    width: 100%;
+}
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e0e0e0;
+}
+.window-panel{
+  
+    background-color: black;
+    border-radius: 10px;
+  overflow: hidden;
+  height: 100%;
+  transition: all 300ms ease-in-out;
+    .nav{
+        height: 30px;
+        background-color: #2d2d2d;
+        border-radius: 10px 10px 0 0;
+        display: flex;
+        align-items: center;
+        padding: 0 10px;
+        gap: 8px;
+        .dot{
+            display: flex;
+            align-items: center;
+            gap: 8px;
+             .red, .yellow, .green{
+            height: 12px;
+            width: 12px;
+            border-radius: 50%;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            i{
+                font-size: 8px;
+                cursor: pointer;
+            }
+        }
+
+        .red{
+            background-color: #ff605c;
+            i{
+                display: none;
+            }
+        }
+        .yellow{
+            background-color: #ffbd44;
+           i{
+                display: none;
+            }
+        }
+        .green{
+            background-color: #00ca56;
+            i{
+                display: none;
+            }
+        }
+      .red:hover, .yellow:hover, .green:hover{
+            i{
+            display: block;
+            }
+        }
+    }
+        .title{
+            h4{
+                color: white;
+                font-size: 14px;
+            }
+        }
+       
+    }
+ .content{
+    padding: 1rem;
+    height: calc(100% - 30px);
+    color: white;
+      overflow: hidden;
+       overflow-y: auto;
+      scrollbar-width: none; 
+ }
+
+}
+
+ .closing{
+    animation: close 300ms forwards;
+ }
+
+@keyframes close {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(0.85) translateY(150px);
+    opacity: 0;
+  }
+}

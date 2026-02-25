@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "img": "https://i.pinimg.com/1200x/9d/09/c7/9d09c73ec5decc01aa987de7d053fef4.jpg",
+    "title": "Weather Forecast App",
+    "techStack": ["HTML", "CSS", "JavaScript", "OpenWeather API"],
+    "repoLink": "https://github.com/fakeuser/weather-app",
+    "liveLink": "https://weather-app-demo.vercel.app"
+  },
+  {
+    "id": 2,
+    "img": "https://i.pinimg.com/1200x/0d/7a/17/0d7a17a6f9eda50f8fba0787adfcff42.jpg",
+    "title": "Todo List App",
+    "techStack": ["React", "CSS", "LocalStorage"],
+    "repoLink": "https://github.com/fakeuser/todo-react",
+    "liveLink": null
+  },
+  {
+    "id": 3,
+    "img": "https://i.pinimg.com/1200x/c6/da/45/c6da451a188e9fbc2e77fd822b8e5f56.jpg",
+    "title": "Personal Portfolio Website",
+    "techStack": ["React", "Tailwind CSS", "Framer Motion"],
+    "repoLink": "https://github.com/fakeuser/portfolio",
+    "liveLink": "https://fakeuser-portfolio.vercel.app"
+  },
+  {
+    "id": 4,
+    "img": "https://i.pinimg.com/736x/07/aa/55/07aa559560afabdc2f5236d6ba9bdafc.jpg",
+    "title": "Expense Tracker",
+    "techStack": ["JavaScript", "Chart.js", "HTML", "CSS"],
+    "repoLink": null,
+    "liveLink": "https://expense-tracker-demo.netlify.app"
+  },
+  {
+    "id": 5,
+    "img": "https://i.pinimg.com/1200x/86/a7/a5/86a7a5ef7a10bfa319846d360f4efae2.jpg",
+    "title": "Quiz App",
+    "techStack": ["React", "API", "CSS"],
+    "repoLink": "https://github.com/fakeuser/quiz-app",
+    "liveLink": null
+  },
+  {
+    "id": 6,
+    "img": "https://i.pinimg.com/1200x/41/d4/73/41d473d91c0674dfe22e550578c17da7.jpg",
+    "title": "E-Commerce UI",
+    "techStack": ["HTML", "CSS", "JavaScript"],
+    "repoLink": "https://github.com/fakeuser/ecommerce-ui",
+    "liveLink": "https://ecommerce-ui-demo.vercel.app"
+  }
+]

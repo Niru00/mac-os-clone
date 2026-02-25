@@ -1,0 +1,103 @@
+# Developer Profile Note
+
+## About Me
+I am a passionate web developer who enjoys building clean, interactive, and user-friendly web applications.  
+I like learning new technologies and improving my problem-solving skills by creating real-world projects.  
+Currently focused on frontend development and gradually moving toward full-stack development.
+
+---
+
+## Knowledge
+- Strong understanding of HTML semantics and CSS layouts
+- Good grasp of JavaScript fundamentals and DOM manipulation
+- Basic understanding of backend concepts and REST APIs
+- Familiar with Git, GitHub, and version control workflows
+- Understanding of responsive design and UI/UX principles
+
+---
+
+## Skills
+
+### Frontend
+- HTML5  
+- CSS3  
+- JavaScript (ES6+)  
+- React.js  
+- Tailwind CSS  
+- Framer Motion (basic)  
+- Figma (UI design & inspiration)
+
+### Backend (Learning)
+- Node.js  
+- Express.js  
+- CRUD operations  
+- REST API basics  
+
+---
+
+## Tools & Platforms
+- Git & GitHub  
+- VS Code  
+- Chrome DevTools  
+- Postman (basic)  
+- Vercel / Netlify (deployment)
+
+---
+
+## Projects
+
+### 1. Weather App
+- Fetches real-time weather data using a public API  
+- Built with HTML, CSS, and JavaScript  
+- Focused on API handling and UI updates  
+
+### 2. Todo App (CRUD)
+- Create, Read, Update, Delete tasks  
+- Built using React (frontend)  
+- Backend planned using Node.js & Express  
+
+### 3. macOS-Style Frontend UI
+- Desktop-like UI with draggable and resizable windows  
+- Inspired by Apple macOS  
+- Focused on UI logic and interactions  
+
+### 4. Dribbble Hero Section Clone
+- Pixel-perfect frontend design  
+- Focused on layout, typography, and responsiveness  
+
+### 5. Portfolio Website
+- Showcases skills and projects  
+- Built with React and Tailwind CSS  
+- Includes smooth animations and transitions  
+
+---
+
+## Currently Learning
+- Advanced React patterns  
+- Full-stack development  
+- Backend authentication  
+- Database basics (MongoDB planned)  
+- Better project structuring  
+
+---
+
+## Goals
+- Secure a frontend internship or freelance projects  
+- Become a full-stack developer  
+- Build production-ready applications  
+- Write clean and maintainable code  
+
+---
+
+## Strengths
+- Consistent learner  
+- Strong UI sense  
+- Curious and self-motivated  
+- Good at breaking down problems  
+
+---
+
+## Notes
+> Focus on building real projects.  
+> Quality projects > Quantity.  
+> Learn by building, not just watching tutorials.

@@ -1,0 +1,18 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html , body{
+    height: 100%;
+    width: 100%;
+}
+.soptifyPanel{
+    height: 100%;
+    width: 100%;
+    iframe{
+        border: none;
+        height: 100%;
+        width: 100%;
+    }
+}

@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html , body{
+    height: 100%;
+    width: 100%;
+}
+footer{
+    width: fit-content;
+    display: flex;
+    position: absolute;
+    bottom: 1rem;
+    justify-content: center;
+    align-items: center;
+    gap: 0.85rem;
+    background-color: rgba(63, 63, 63, 0.473);
+    backdrop-filter: blur(5px);
+    left: 50%;
+    transform: translate(-50%);
+    padding: 0.55rem;
+    border-radius: 10px;
+    z-index: 99;
+    .icon{
+        padding: 0.45rem;
+        border-radius: 10px;
+          transition: all 0.3s ease-in-out;
+    }
+    .cli,.github{
+        background-color: black;
+    }
+    .calender{
+        background: linear-gradient(to bottom, rgba(0, 0, 255, 0.316), rgba(0, 0, 255, 0.623))
+    }
+    .link{
+        background: linear-gradient(to bottom,rgba(187, 6, 187, 0.507), rgb(187, 6, 187))
+    }
+    .mail{
+         background: linear-gradient(to bottom, #5B88FF, rgba(0, 0, 255, 0.623))
+    }
+    .note{
+        background: linear-gradient(to bottom, rgba(255, 165, 0, 0.507), rgb(255, 165, 0))
+    }
+    .pdf{
+        background: linear-gradient(to bottom, rgba(255, 0, 0, 0.507), rgb(255, 0, 0))
+    }
+    .spotify{
+        background: linear-gradient(to bottom, rgba(0, 255, 0, 0.507), rgb(0, 255, 0))
+    }
+    .icon:hover{
+        scale: 1.2;
+        transform: translateY(-25%);
+        cursor: pointer;
+    }
+    .icon:hover +.icon,
+    .icon:has(+.icon:hover)
+    {
+        scale: 1.1;
+        transform: translateY(-15%);
+    }
+}
